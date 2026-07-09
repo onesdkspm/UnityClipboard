@@ -33,8 +33,8 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "UnityClipboard",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityClipboard/2.0.3-dev-1482218/UnityClipboard.xcframework.zip",
-            checksum: "e838a5348b10447057686b5fb23820f89bc4db73a90b280443ffd0c14a1102ca"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityClipboard/2.0.3-dev-1482584/UnityClipboard.xcframework.zip",
+            checksum: "882bb2c28b7edb723907730aa2e71210fdb44ca8d31626228fdd332a78b75cfd"
         )
     ]
 )
