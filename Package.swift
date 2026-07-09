@@ -11,7 +11,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/onesdkspm/UnityBridge.git", from: "2.0.0"),
+        .package(url: "https://github.com/onesdkspm/UnityBridge.git", from: "2.0.3"),
     ],
     targets: [
         // ========== Wrapper Target（统一管理系统依赖）==========
@@ -33,8 +33,8 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "UnityClipboard",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityClipboard/1.1.0-dev-1475329/UnityClipboard.xcframework.zip",
-            checksum: "971c9b176a5a3c751702e810b202301aae2910590cc78f57855406ae774bfbb5"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityClipboard/2.0.3-dev-1482218/UnityClipboard.xcframework.zip",
+            checksum: "e838a5348b10447057686b5fb23820f89bc4db73a90b280443ffd0c14a1102ca"
         )
     ]
 )
